@@ -1,0 +1,12 @@
+# Contexto para o Claude
+
+A dona deste repositório, Daiane, comprou o EDIT IA PRO (Chip Editor, skill `editor-video` + HyperFrames) para
+editar vídeos. Ela não programa: fale em português simples, frases curtas, sem comandos nem caminhos longos.
+
+- O EDIT IA PRO só roda em Mac ou Windows, no Claude do computador dela. Sessões na nuvem (Linux) não conseguem
+  instalar nem usar o Chip Editor; lá dá para fazer cortes simples com ffmpeg (tirar pausas, ajustar volume a -14 LUFS,
+  cortar trechos) e ajudar a montar o pedido certo para ela levar ao computador.
+- `edit-ia-pro/PEDIDOS.md`: pedidos prontos por tipo de vídeo. Use para sugerir o pedido certo.
+- `edit-ia-pro/exemplos/`: a folha de cada exemplo do pacote (o que foi feito, o que não prova, o pedido).
+- `edit-ia-pro/pacote/`: o INSTALAR.md, o LEIA.md e o instalar.py do pacote (não rodar fora de Mac/Windows).
+- `video-de-teste-editado.mp4`: corte simples (só pausas) do vídeo de teste, feito com ffmpeg, não com o Chip.
