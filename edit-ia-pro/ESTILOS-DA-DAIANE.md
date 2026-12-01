@@ -26,3 +26,5 @@ Quando ela pedir uma edição, ofereça esta lista e deixe ela escolher um ou v�
 - Primeiro mostrar amostra de 5 a 10 segundos, depois o vídeo inteiro.
 - Estilos 5, 7, 14 e 15 têm limite: dizer isso com clareza antes de prometer.
 - Na nuvem (Linux) só dá para cortes simples; as animações são feitas no computador dela.
+- Os vídeos de referência estão em `edit-ia-pro/referencias/` (referencia-1 tem os estilos 1 a 7; referencia-2 tem os estilos 8 a 16 e repete alguns). Dá para extrair quadros com ffmpeg para ver o estilo de novo.
+
