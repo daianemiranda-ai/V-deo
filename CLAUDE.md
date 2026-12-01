@@ -10,4 +10,4 @@ editar vídeos. Ela não programa: fale em português simples, frases curtas, se
 - `edit-ia-pro/exemplos/`: a folha de cada exemplo do pacote (o que foi feito, o que não prova, o pedido).
 - `edit-ia-pro/pacote/`: o INSTALAR.md, o LEIA.md e o instalar.py do pacote (não rodar fora de Mac/Windows).
 - `video-de-teste-editado.mp4`: corte simples (só pausas) do vídeo de teste, feito com ffmpeg, não com o Chip.
-- `edit-ia-pro/ESTILOS-DA-DAIANE.md`: os 7 estilos de animação que ela quer ter. Quando ela pedir uma edição, ofereça essa lista (um ou vários estilos) e monte o pedido.
+- `edit-ia-pro/ESTILOS-DA-DAIANE.md`: os 16 estilos de animação que ela quer ter. Quando ela pedir uma edição, ofereça essa lista (um ou vários estilos) e monte o pedido.
