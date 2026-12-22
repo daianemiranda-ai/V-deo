@@ -11,3 +11,5 @@ editar vídeos. Ela não programa: fale em português simples, frases curtas, se
 - `edit-ia-pro/pacote/`: o INSTALAR.md, o LEIA.md e o instalar.py do pacote (não rodar fora de Mac/Windows).
 - `video-de-teste-editado.mp4`: corte simples (só pausas) do vídeo de teste, feito com ffmpeg, não com o Chip.
 - `referencias-de-video/`: pasta única com os vídeos de referência, os quadros e `ESTILOS.md` (os 16 estilos de animação que ela quer ter); comece por `LEIA.md`. Quando ela pedir uma edição, ofereça essa lista (um ou vários estilos) e monte o pedido.
+- `.claude/skills/editor-de-video-daiane/`: a skill de editor de vídeo dela (corte + 16 estilos + pedido pronto). Mantenha `referencias/estilos.md` da skill igual a `referencias-de-video/ESTILOS.md`.
+
